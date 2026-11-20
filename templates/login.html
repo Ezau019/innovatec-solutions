@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>InnovaTec Solutions - Iniciar Sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='acceso.css') }}">
+</head>
+<body>
+
+    <!-- ==========================================
+         SECCIÓN 1: Encabezado (Navegación / Header)
+         ========================================== -->
+    <header>
+        <div class="logo">
+            <span>[Logotipo de InnovaTec Solutions]</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="nuestra-base.html">Nuestra Base</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==========================================
+         SECCIÓN PRINCIPAL: Formulario de Acceso
+         ========================================== -->
+    <main class="seccion-acceso">
+        <div class="caja-acceso">
+            <h1>Iniciar Sesión</h1>
+            <p>Ingresa tus datos para acceder a la plataforma de InnovaTec Solutions.</p>
+
+            <form action="/procesar_login" method="POST" class="formulario-acceso">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" placeholder="Escribe tu contraseña" required>
+
+                <button type="submit" class="boton-principal">Ingresar &rarr;</button>
+            </form>
+
+            <div class="enlaces-extra">
+                <p>¿No tienes una cuenta? <a href="registro.html">Regístrate aquí</a></p>
+                <a href="index.html" class="enlace-volver">&larr; Volver al inicio</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==========================================
+         SECCIÓN 5: Pie de página (Footer)
+         ========================================== -->
+    <footer>
+        <div class="footer-columna-marca">
+            <div>[Logotipo de InnovaTec Solutions]</div>
+            <p>Soluciones tecnológicas que impulsan el progreso y construyen un futuro mejor.</p>
+        </div>
+        
+        <div class="footer-columna-enlaces">
+            <h4>Enlaces rápidos</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="nuestra-base.html">Nuestra Base</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-columna-contacto">
+            <h4>Contáctanos</h4>
+            <ul>
+                <li>info@innovatecsolutions.com</li>
+                <li>+52 800 123 4567</li>
+                <li>Nuevo León, México</li>
+            </ul>
+        </div>
+        
+        <div class="footer-columna-social">
+            <h4>Síguenos</h4>
+            <div class="iconos-redes">
+                <span>[Icono LinkedIn]</span>
+                <span>[Icono Twitter/X]</span>
+                <span>[Icono Facebook]</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

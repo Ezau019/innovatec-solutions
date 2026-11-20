@@ -1,0 +1,98 @@
+/* ==========================================
+   ESTILOS DE LA PESTAÑA: CONTACTO
+   ========================================== */
+.seccion-contacto {
+    padding: 4rem 5%;
+    background-color: #f9f9f9;
+}
+
+.contacto-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem auto;
+}
+
+.contacto-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+    color: #0f2b5b;
+}
+
+.contacto-header p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.contacto-contenedor {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Estilos del formulario */
+.form-cotizacion {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-cotizacion label {
+    font-weight: bold;
+    color: #0f2b5b;
+    margin-bottom: 0.4rem;
+}
+
+.form-cotizacion input,
+.form-cotizacion select,
+.form-cotizacion textarea {
+    padding: 0.8rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.btn-enviar {
+    background-color: #0f2b5b;
+    color: #ffffff;
+    padding: 1rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #12a4b6;
+}
+
+/* Tarjeta lateral de información */
+.info-contacto-lateral {
+    background-color: #0b2a59;
+    color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+.info-contacto-lateral h3 {
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+.info-contacto-lateral p {
+    margin-bottom: 1rem;
+    color: #ddd;
+}
+
+.info-contacto-lateral strong {
+    color: #12a4b6; /* Resalta las etiquetas en cian */
+}

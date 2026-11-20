@@ -1,0 +1,104 @@
+/* ==========================================
+   ESTILOS DE ACCESO (LOGIN Y REGISTRO)
+   ========================================== */
+.seccion-acceso {
+    padding: 4rem 5%;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.caja-acceso {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 2.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    border-top: 5px solid #0f2b5b; /* Detalle superior en azul corporativo */
+}
+
+.caja-acceso h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    color: #0f2b5b;
+}
+
+.caja-acceso > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+}
+
+.formulario-acceso {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-acceso label {
+    font-weight: bold;
+    color: #0f2b5b;
+    margin-bottom: 0.4rem;
+    font-size: 0.95rem;
+}
+
+.formulario-acceso input {
+    padding: 0.8rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.formulario-acceso input:focus {
+    outline: 2px solid #12a4b6; /* Resalta en cian al escribir */
+    border-color: transparent;
+}
+
+.boton-principal {
+    background-color: #0f2b5b;
+    color: #ffffff;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.boton-principal:hover {
+    background-color: #12a4b6; /* Cambia a cian al pasar el mouse */
+}
+
+.enlaces-extra {
+    margin-top: 1.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid #eee;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.enlaces-extra p {
+    margin-bottom: 0.8rem;
+    color: #555;
+}
+
+.enlaces-extra a {
+    color: #12a4b6;
+    font-weight: bold;
+}
+
+.enlaces-extra a:hover {
+    text-decoration: underline;
+}
+
+.enlace-volver {
+    display: inline-block;
+    color: #666 !important;
+    font-weight: normal !important;
+}

@@ -1,0 +1,260 @@
+/* ==========================================
+   ESTILOS GENERALES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3, h4 {
+    color: #0f2b5b; /* Azul corporativo oscuro */
+}
+
+/* ==========================================
+   SECCIÓN 1: Encabezado (Header)
+   ========================================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+header .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   SECCIÓN 2: Principal (Hero Section)
+   ========================================== */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 5%;
+    background-color: #ffffff;
+    gap: 2rem;
+}
+
+.hero-texto {
+    flex: 1;
+    padding-right: 2rem;
+}
+
+.hero-texto h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.hero-texto p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #666;
+}
+
+.botones-llamado-accion {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Botón principal (Conoce nuestros servicios) */
+.botones-llamado-accion a:first-child {
+    background-color: #0f2b5b; 
+    color: #ffffff;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 2px solid #0f2b5b;
+}
+
+/* Botón secundario (Ver proyectos) */
+.botones-llamado-accion a:last-child {
+    background-color: #ffffff; 
+    color: #0f2b5b;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 2px solid #0f2b5b;
+}
+
+/* Contenedor de la imagen */
+.hero-imagen-placeholder {
+    flex: 1;
+    height: 350px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; 
+    border-radius: 8px; 
+    background-color: transparent; 
+    border: none; 
+}
+
+/* Regla para la imagen en sí */
+.hero-imagen-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* ==========================================
+   SECCIÓN 3: Características y Servicios
+   ========================================== */
+.caracteristicas-servicios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding: 3rem 5%;
+    background-color: #f4f4f4;
+    border-bottom: 1px solid #ddd;
+}
+
+.servicio-item {
+    background-color: #ffffff;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.icono-placeholder {
+    width: 60px;
+    height: 60px;
+    background-color: #12a4b6; /* Azul claro / Cian */
+    color: #ffffff;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    text-align: center;
+    padding: 5px;
+}
+
+.servicio-item h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* ==========================================
+   SECCIÓN 4: Impacto y Base
+   ========================================== */
+.impacto-y-base {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 4rem 5%;
+    background-color: #ffffff;
+}
+
+.impacto-estadisticas h2,
+.nuestra-base-info h2 {
+    margin-bottom: 1.5rem;
+}
+
+.impacto-estadisticas ul {
+    display: flex;
+    gap: 2rem;
+}
+
+.impacto-estadisticas li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.nuestra-base-info p {
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.caja-resaltada {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: #f26a21; /* Naranja vibrante */
+    color: #ffffff;
+    border-radius: 8px; 
+}
+
+.caja-resaltada strong {
+    font-size: 3rem;
+    line-height: 1;
+    color: #ffffff;
+}
+
+/* ==========================================
+   SECCIÓN 5: Pie de página (Footer)
+   ========================================== */
+footer {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 2rem;
+    padding: 4rem 5%;
+    background-color: #0b2a59; /* Azul oscuro corporativo */
+    color: #fff;
+}
+
+footer a {
+    color: #ddd;
+}
+
+footer h4 {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    color: #ffffff; /* Esto forzará el color blanco */
+}
+
+.footer-columna-marca p {
+    margin-top: 1rem;
+    color: #bbb;
+}
+
+footer ul li {
+    margin-bottom: 0.5rem;
+    color: #ddd;
+}
+
+.iconos-redes {
+    display: flex;
+    gap: 1rem;
+}
+
+.iconos-redes span {
+    display: inline-block;
+    padding: 0.5rem;
+    background-color: #555;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "nombre": "Ezau",
+        "empresa": "Universidad Politecnica de Garcia",
+        "correo": "ezau123@gmail.com",
+        "password": "12345678"
+    },
+    {
+        "nombre": "Alejandro",
+        "empresa": "hola.org",
+        "correo": "ale123@gmail.com",
+        "password": "87654321"
+    }
+]

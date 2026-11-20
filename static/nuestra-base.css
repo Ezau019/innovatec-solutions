@@ -1,0 +1,52 @@
+/* ==========================================
+   ESTILOS DE LA PESTAÑA: NUESTRA BASE
+   ========================================== */
+.seccion-base {
+    padding: 4rem 5%;
+    background-color: #f9f9f9;
+}
+
+.seccion-base > h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #0f2b5b;
+    text-align: center;
+}
+
+.seccion-base > p {
+    font-size: 1.1rem;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 3rem auto;
+    text-align: center;
+}
+
+.contenido-base {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.bloque-base {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    border-top: 5px solid #f26a21; /* Detalle superior en naranja ODS 9 */
+}
+
+.bloque-base h2 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #0f2b5b;
+}
+
+.bloque-base p, 
+.bloque-base ul li {
+    color: #555;
+    margin-bottom: 0.8rem;
+}
+
+.bloque-base ul li strong {
+    color: #0f2b5b;
+}

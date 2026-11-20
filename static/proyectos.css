@@ -1,0 +1,70 @@
+/* ==========================================
+   ESTILOS DE LA PESTAÑA: PROYECTOS
+   ========================================== */
+.seccion-proyectos {
+    padding: 4rem 5%;
+    background-color: #ffffff;
+}
+
+.intro-proyectos {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem auto;
+}
+
+.intro-proyectos h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #0f2b5b;
+}
+
+.intro-proyectos p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Cuadrícula de proyectos */
+.lista-proyectos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.proyecto-card {
+    background-color: #f9f9f9;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    border-left: 5px solid #0f2b5b;
+}
+
+.proyecto-card .tag {
+    display: inline-block;
+    background-color: #12a4b6; /* Cian */
+    color: #ffffff;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.proyecto-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    color: #0f2b5b;
+}
+
+.proyecto-card p {
+    color: #666;
+    margin-bottom: 1.2rem;
+}
+
+.proyecto-card a {
+    color: #f26a21; /* Naranja corporativo */
+    font-weight: bold;
+}
+
+.proyecto-card a:hover {
+    text-decoration: underline;
+}
