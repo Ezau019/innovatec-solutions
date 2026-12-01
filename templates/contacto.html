@@ -30,7 +30,11 @@
                 <li><a href="proyectos.html">Proyectos</a></li>
                 <li><a href="nuestra-base.html">Nuestra Base</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
-                <li><a href="login.html">Iniciar Sesión</a></li>
+                {% if session.get('usuario') %}
+                    <li><a href="perfil.html"><strong>Mi Perfil</strong></a></li>
+                {% else %}
+                    <li><a href="login.html">Iniciar Sesión</a></li>
+                {% endif %}
             </ul>
         </nav>
     </header>

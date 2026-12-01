@@ -95,6 +95,8 @@ def contacto():
 
 @app.route("/login.html")
 def login():
+    if "usuario" in session:
+        return redirect("/perfil.html")
     return render_template("login.html")
 
 @app.route("/registro.html")
