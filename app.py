@@ -187,11 +187,11 @@ def procesar_login():
 
 @app.route("/procesar_cotizacion", methods=["POST"])
 def procesar_cotizacion():
-    nombre = request.form.get("nombre")
-    empresa = request.form.get("empresa")
-    correo = request.form.get("correo")
-    servicio = request.form.get("servicio")
-    mensaje = request.form.get("mensaje")
+    nombre = request.form.get("nombre") or "Sin nombre"
+    empresa = request.form.get("empresa") or "Particular"
+    correo = request.form.get("correo") or ""
+    servicio = request.form.get("servicio") or "General"
+    mensaje = request.form.get("mensaje") or ""
 
     with administrar_conexion(obtener_conexion()) as conn:
         cursor = conn.cursor()

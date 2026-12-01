@@ -56,25 +56,25 @@
             {% endwith %}
             <form action="/procesar_cotizacion" method="POST" class="form-cotizacion">
                 <label>Nombre completo *</label>
-                <input type="text" placeholder="Ej. María López" required>
+                <input type="text" name="nombre" placeholder="Ej. María López" required>
 
                 <label>Empresa o institución *</label>
-                <input type="text" placeholder="Nombre de tu empresa o institución" required>
+                <input type="text" name="empresa" placeholder="Nombre de tu empresa o institución" required>
 
                 <label>Correo electrónico *</label>
-                <input type="email" placeholder="ejemplo@correo.com" required>
+                <input type="email" name="correo" placeholder="ejemplo@correo.com" required>
 
                 <label>Tipo de servicio *</label>
-                <select required>
+                <select name="servicio" required>
                     <option value="">Selecciona una opción</option>
-                    <option value="internet">Internet e infraestructura</option>
-                    <option value="iot">IoT y sensores</option>
-                    <option value="automatizacion">Automatización</option>
-                    <option value="energia">Energías renovables</option>
+                    <option value="Internet e infraestructura">Internet e infraestructura</option>
+                    <option value="IoT y sensores">IoT y sensores</option>
+                    <option value="Automatización">Automatización</option>
+                    <option value="Energías renovables">Energías renovables</option>
                 </select>
 
                 <label>Mensaje o detalles del proyecto *</label>
-                <textarea rows="5" placeholder="Cuéntanos sobre tu proyecto, objetivos y requerimientos..." required></textarea>
+                <textarea name="mensaje" rows="5" placeholder="Cuéntanos sobre tu proyecto, objetivos y requerimientos..." required></textarea>
 
                 <button type="submit" class="btn-enviar">Enviar solicitud &rarr;</button>
             </form>
