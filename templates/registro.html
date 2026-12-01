@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <title>InnovaTec Solutions - Registro</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='acceso.css') }}">
@@ -12,9 +13,20 @@
          SECCIÓN 1: Encabezado (Navegación / Header)
          ========================================== -->
     <header>
-        <div class="logo">
-            <span>[Logotipo de InnovaTec Solutions]</span>
-        </div>
+        <a href="index.html" class="logo-marca">
+            <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="42" height="42" rx="8" fill="#0f2b5b"/>
+                <circle cx="21" cy="21" r="9" stroke="#12a4b6" stroke-width="3"/>
+                <circle cx="21" cy="12" r="3" fill="#f26a21"/>
+                <circle cx="13" cy="26" r="3" fill="#12a4b6"/>
+                <circle cx="29" cy="26" r="3" fill="#12a4b6"/>
+                <path d="M21 15V21L26 24" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <div class="logo-texto">
+                <span class="nombre-principal">InnovaTec</span>
+                <span class="sub-nombre">Solutions</span>
+            </div>
+        </a>
         <nav>
             <ul>
                 <li><a href="index.html">Inicio</a></li>
@@ -62,7 +74,17 @@
          ========================================== -->
     <footer>
         <div class="footer-columna-marca">
-            <div>[Logotipo de InnovaTec Solutions]</div>
+            <div class="logo-marca">
+                <svg width="36" height="36" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="42" height="42" rx="8" fill="#12a4b6"/>
+                    <circle cx="21" cy="21" r="9" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="21" cy="12" r="3" fill="#f26a21"/>
+                </svg>
+                <div class="logo-texto">
+                    <span class="nombre-principal" style="color: #ffffff;">InnovaTec</span>
+                    <span class="sub-nombre">Solutions</span>
+                </div>
+            </div>
             <p>Soluciones tecnológicas que impulsan el progreso y construyen un futuro mejor.</p>
         </div>
         
@@ -80,18 +102,18 @@
         <div class="footer-columna-contacto">
             <h4>Contáctanos</h4>
             <ul>
-                <li>info@innovatecsolutions.com</li>
-                <li>+52 800 123 4567</li>
-                <li>Nuevo León, México</li>
+                <li><i class="bi bi-envelope"></i> info@innovatecsolutions.com</li>
+                <li><i class="bi bi-telephone"></i> +52 800 123 4567</li>
+                <li><i class="bi bi-geo-alt"></i> Nuevo León, México</li>
             </ul>
         </div>
         
         <div class="footer-columna-social">
             <h4>Síguenos</h4>
             <div class="iconos-redes">
-                <span>[Icono LinkedIn]</span>
-                <span>[Icono Twitter/X]</span>
-                <span>[Icono Facebook]</span>
+                <span><i class="bi bi-linkedin"></i></span>
+                <span><i class="bi bi-twitter-x"></i></span>
+                <span><i class="bi bi-facebook"></i></span>
             </div>
         </div>
     </footer>

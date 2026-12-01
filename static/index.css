@@ -39,9 +39,30 @@ header {
     border-bottom: 1px solid #ddd;
 }
 
-header .logo {
-    font-weight: bold;
-    font-size: 1.2rem;
+.logo-marca {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+}
+
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.logo-texto .nombre-principal {
+    color: #0f2b5b;
+    font-weight: 800;
+    font-size: 1.3rem;
+}
+
+.logo-texto .sub-nombre {
+    color: #12a4b6;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
 }
 
 nav ul {
@@ -156,7 +177,7 @@ nav a:hover {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.7rem;
+    font-size: 1.6rem;
     text-align: center;
     padding: 5px;
 }
@@ -252,9 +273,22 @@ footer ul li {
 }
 
 .iconos-redes span {
-    display: inline-block;
-    padding: 0.5rem;
-    background-color: #555;
-    border-radius: 4px;
-    font-size: 0.8rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: #12a4b6;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 1.1rem;
+}
+
+.img-tarjeta {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    display: block;
 }

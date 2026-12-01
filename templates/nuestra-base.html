@@ -2,15 +2,27 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <title>InnovaTec Solutions - Nuestra Base</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='nuestra-base.css') }}">
 </head>
 <body>
     <header>
-        <div class="logo">
-            <span>[Logotipo de InnovaTec Solutions]</span>
-        </div>
+        <a href="index.html" class="logo-marca">
+            <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="42" height="42" rx="8" fill="#0f2b5b"/>
+                <circle cx="21" cy="21" r="9" stroke="#12a4b6" stroke-width="3"/>
+                <circle cx="21" cy="12" r="3" fill="#f26a21"/>
+                <circle cx="13" cy="26" r="3" fill="#12a4b6"/>
+                <circle cx="29" cy="26" r="3" fill="#12a4b6"/>
+                <path d="M21 15V21L26 24" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <div class="logo-texto">
+                <span class="nombre-principal">InnovaTec</span>
+                <span class="sub-nombre">Solutions</span>
+            </div>
+        </a>
         <nav>
             <ul>
                 <li><a href="index.html">Inicio</a></li>
@@ -27,10 +39,12 @@
         <p>Este proyecto se fundamenta en el ODS 9 y en estándares de calidad, usabilidad y desarrollo de software que aseguran soluciones confiables, eficientes y sostenibles.</p>
         <div class="contenido-base">
             <div class="bloque-base">
+                <div class="icono-placeholder"><i class="bi bi-globe-americas"></i></div>
                 <h2>1) ODS 9: Industria, innovación e infraestructura</h2>
                 <p>El proyecto se apoya en la ODS 9 porque promueve conectividad, innovación, infraestructura sostenible y desarrollo tecnológico en empresas, escuelas y comunidades.</p>
             </div>
             <div class="bloque-base">
+                <div class="icono-placeholder"><i class="bi bi-award-fill"></i></div>
                 <h2>2) Normas ISO que respaldan el proyecto</h2>
                 <ul>
                     <li><strong>ISO 9001:</strong> Gestión de calidad y mejora continua.</li>
@@ -40,6 +54,7 @@
                 </ul>
             </div>
             <div class="bloque-base">
+                <div class="icono-placeholder"><i class="bi bi-layers-fill"></i></div>
                 <h2>3) Tipo de arquitectura</h2>
                 <p>Sitio web dinámico con estructura jerárquica y modular, arquitectura cliente-servidor con componentes de front-end, back-end y base de datos para escalabilidad, seguridad y rendimiento.</p>
             </div>
@@ -47,7 +62,17 @@
     </main>
     <footer>
         <div class="footer-columna-marca">
-            <div>[Logotipo de InnovaTec Solutions]</div>
+            <div class="logo-marca">
+                <svg width="36" height="36" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="42" height="42" rx="8" fill="#12a4b6"/>
+                    <circle cx="21" cy="21" r="9" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="21" cy="12" r="3" fill="#f26a21"/>
+                </svg>
+                <div class="logo-texto">
+                    <span class="nombre-principal" style="color: #ffffff;">InnovaTec</span>
+                    <span class="sub-nombre">Solutions</span>
+                </div>
+            </div>
             <p>Soluciones tecnológicas que impulsan el progreso y construyen un futuro mejor.</p>
         </div>
         <div class="footer-columna-enlaces">
@@ -63,17 +88,17 @@
         <div class="footer-columna-contacto">
             <h4>Contáctanos</h4>
             <ul>
-                <li>hola@innovatecsolutions.com</li>
-                <li>+52 600 123 4560</li>
-                <li>Nuevo León, México</li>
+                <li><i class="bi bi-envelope"></i> info@innovatecsolutions.com</li>
+                <li><i class="bi bi-telephone"></i> +52 800 123 4567</li>
+                <li><i class="bi bi-geo-alt"></i> Nuevo León, México</li>
             </ul>
         </div>
         <div class="footer-columna-social">
             <h4>Síguenos</h4>
             <div class="iconos-redes">
-                <span>[Icono LinkedIn]</span>
-                <span>[Icono Twitter/X]</span>
-                <span>[Icono Facebook]</span>
+                <span><i class="bi bi-linkedin"></i></span>
+                <span><i class="bi bi-twitter-x"></i></span>
+                <span><i class="bi bi-facebook"></i></span>
             </div>
         </div>
     </footer>
