@@ -47,6 +47,16 @@
             <h1>Iniciar Sesión</h1>
             <p>Ingresa tus datos para acceder a la plataforma de InnovaTec Solutions.</p>
 
+            {% with mensajes = get_flashed_messages(with_categories=true) %}
+                {% if mensajes %}
+                    {% for categoria, mensaje in mensajes %}
+                        <div class="alert alert-{{ categoria }} alert-dismissible fade show" role="alert">
+                            {{ mensaje }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
             <form action="/procesar_login" method="POST" class="formulario-acceso">
                 <label for="correo">Correo electrónico</label>
                 <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
